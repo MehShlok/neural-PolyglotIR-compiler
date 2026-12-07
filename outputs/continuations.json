@@ -1,0 +1,291 @@
+{
+  "training_shapes": 80,
+  "test_seed": 121,
+  "conditional_depths": [
+    2,
+    3,
+    4
+  ],
+  "test_shapes_per_depth": 12,
+  "inputs": [
+    -2,
+    0,
+    1,
+    2,
+    4
+  ],
+  "dispatch": {
+    "('while', False, 'true')": "body",
+    "('while', False, 'false')": "resume",
+    "('if', True, 'true')": "body",
+    "('if', True, 'false')": "alternate",
+    "('if', False, 'true')": "body",
+    "('if', False, 'false')": "resume"
+  },
+  "exit_to_header": {
+    "while": true,
+    "if": false
+  },
+  "results": {
+    "Python/flat": [
+      {
+        "exact_graphs": 11,
+        "graphs": 12,
+        "correct_edges": 298,
+        "edges": 299,
+        "exact_traces": 57,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 1,
+        "graphs": 12,
+        "correct_edges": 517,
+        "edges": 575,
+        "exact_traces": 35,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 645,
+        "edges": 738,
+        "exact_traces": 25,
+        "runs": 60
+      }
+    ],
+    "Python/stacked": [
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 299,
+        "edges": 299,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 575,
+        "edges": 575,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 738,
+        "edges": 738,
+        "exact_traces": 60,
+        "runs": 60
+      }
+    ],
+    "Python/next_line": [
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 222,
+        "edges": 299,
+        "exact_traces": 0,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 423,
+        "edges": 575,
+        "exact_traces": 0,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 537,
+        "edges": 738,
+        "exact_traces": 0,
+        "runs": 60
+      }
+    ],
+    "Python/broken_resume": [
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 210,
+        "edges": 299,
+        "exact_traces": 6,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 389,
+        "edges": 575,
+        "exact_traces": 4,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 499,
+        "edges": 738,
+        "exact_traces": 10,
+        "runs": 60
+      }
+    ],
+    "Python/reference": [
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 299,
+        "edges": 299,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 575,
+        "edges": 575,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 738,
+        "edges": 738,
+        "exact_traces": 60,
+        "runs": 60
+      }
+    ],
+    "Java/flat": [
+      {
+        "exact_graphs": 11,
+        "graphs": 12,
+        "correct_edges": 298,
+        "edges": 299,
+        "exact_traces": 57,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 1,
+        "graphs": 12,
+        "correct_edges": 517,
+        "edges": 575,
+        "exact_traces": 35,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 645,
+        "edges": 738,
+        "exact_traces": 25,
+        "runs": 60
+      }
+    ],
+    "Java/stacked": [
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 299,
+        "edges": 299,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 575,
+        "edges": 575,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 738,
+        "edges": 738,
+        "exact_traces": 60,
+        "runs": 60
+      }
+    ],
+    "Java/next_line": [
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 222,
+        "edges": 299,
+        "exact_traces": 0,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 423,
+        "edges": 575,
+        "exact_traces": 0,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 537,
+        "edges": 738,
+        "exact_traces": 0,
+        "runs": 60
+      }
+    ],
+    "Java/broken_resume": [
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 210,
+        "edges": 299,
+        "exact_traces": 6,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 389,
+        "edges": 575,
+        "exact_traces": 4,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 0,
+        "graphs": 12,
+        "correct_edges": 499,
+        "edges": 738,
+        "exact_traces": 10,
+        "runs": 60
+      }
+    ],
+    "Java/reference": [
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 299,
+        "edges": 299,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 575,
+        "edges": 575,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 738,
+        "edges": 738,
+        "exact_traces": 60,
+        "runs": 60
+      }
+    ]
+  }
+}
