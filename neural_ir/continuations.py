@@ -34,6 +34,22 @@ def scopes(rows):
 
 
 class Continuations:
+    @classmethod
+    def from_syntax_rules(cls):
+        """Source-only control with explicitly supplied keyword semantics."""
+        model = cls()
+        model.dispatch = {
+            (kind, has_else, arm): role
+            for kind in ("if", "while")
+            for has_else in (False, True)
+            for arm, role in (
+                ("true", "body"),
+                ("false", "alternate" if has_else else "resume"),
+            )
+        }
+        model.exits = {"if": False, "while": True}
+        return model
+
     def fit(self, examples, lexical_only=False):
         dispatch, exits = defaultdict(Counter), defaultdict(Counter)
         for source, graph in examples:

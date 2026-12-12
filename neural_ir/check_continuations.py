@@ -36,6 +36,7 @@ def main():
     flat=PathRanker().fit(training)
     stacked=Continuations().fit(training)
     lexical=Continuations().fit(training,lexical_only=True)
+    syntax=Continuations.from_syntax_rules()
     rng=random.Random(121)
     tests=[]
     for depth in (2,3,4):
@@ -51,7 +52,7 @@ def main():
     report={}
     for lang in ("Python","Java"):
         native=oracle(tests,lang,args.java)
-        for name in ("flat","stacked","next_line","broken_resume","reference"):
+        for name in ("flat","stacked","next_line","broken_resume","syntax_rules","reference"):
             parts=[Counter() for _ in range(3)]
             for i,pair in enumerate(tests):
                 src,gold,_=pair[lang]
@@ -62,6 +63,8 @@ def main():
                     pred=flat.predict(rows)
                 elif name=="next_line":
                     pred=lexical.predict(rows)
+                elif name=="syntax_rules":
+                    pred=syntax.predict(rows)
                 else:
                     pred=stacked.predict(rows,disable_stack=name=="broken_resume")
                 counts=parts[i//12]

@@ -131,6 +131,32 @@
         "runs": 60
       }
     ],
+    "Python/syntax_rules": [
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 299,
+        "edges": 299,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 575,
+        "edges": 575,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 738,
+        "edges": 738,
+        "exact_traces": 60,
+        "runs": 60
+      }
+    ],
     "Python/reference": [
       {
         "exact_graphs": 12,
@@ -258,6 +284,32 @@
         "correct_edges": 499,
         "edges": 738,
         "exact_traces": 10,
+        "runs": 60
+      }
+    ],
+    "Java/syntax_rules": [
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 299,
+        "edges": 299,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 575,
+        "edges": 575,
+        "exact_traces": 60,
+        "runs": 60
+      },
+      {
+        "exact_graphs": 12,
+        "graphs": 12,
+        "correct_edges": 738,
+        "edges": 738,
+        "exact_traces": 60,
         "runs": 60
       }
     ],
