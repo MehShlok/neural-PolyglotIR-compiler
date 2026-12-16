@@ -1,0 +1,50 @@
+{
+  "training_source_count": 80,
+  "manual_programs": 3,
+  "inputs": [
+    -2,
+    0,
+    1,
+    2,
+    4
+  ],
+  "source_derived_targets": "fixed syntax rules on unlabeled training source",
+  "results": {
+    "Python/source_pseudo": {
+      "graphs": 3,
+      "exact_graphs": 2,
+      "runs": 15,
+      "exact_traces": 12
+    },
+    "Python/next_line": {
+      "graphs": 3,
+      "exact_graphs": 0,
+      "runs": 15,
+      "exact_traces": 0
+    },
+    "Python/syntax_rules": {
+      "graphs": 3,
+      "exact_graphs": 3,
+      "runs": 15,
+      "exact_traces": 15
+    },
+    "Java/source_pseudo": {
+      "graphs": 3,
+      "exact_graphs": 2,
+      "runs": 15,
+      "exact_traces": 12
+    },
+    "Java/next_line": {
+      "graphs": 3,
+      "exact_graphs": 0,
+      "runs": 15,
+      "exact_traces": 0
+    },
+    "Java/syntax_rules": {
+      "graphs": 3,
+      "exact_graphs": 3,
+      "runs": 15,
+      "exact_traces": 15
+    }
+  }
+}
