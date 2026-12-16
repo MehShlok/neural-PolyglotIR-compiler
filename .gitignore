@@ -15,3 +15,4 @@ outputs/endpoint-allocation-evidence.json
 
 # Private working journal
 /outputs/PROJECT_LOG.md
+/outputs/source-corpus/

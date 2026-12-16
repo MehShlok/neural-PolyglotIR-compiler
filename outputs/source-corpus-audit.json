@@ -1,0 +1,66 @@
+{
+  "Python": {
+    "train_files": 35,
+    "test_files": 80,
+    "pairs_above_0_90": 0,
+    "closest": [
+      {
+        "test_path": "Textualize/rich/rich/prompt.py",
+        "train_path": "pallets/click/src/click/termui.py",
+        "similarity": 0.3225
+      },
+      {
+        "test_path": "Textualize/rich/rich/progress_bar.py",
+        "train_path": "pallets/click/src/click/shell_completion.py",
+        "similarity": 0.2846
+      },
+      {
+        "test_path": "Textualize/rich/rich/_unicode_data/__init__.py",
+        "train_path": "psf/requests/src/requests/help.py",
+        "similarity": 0.2825
+      },
+      {
+        "test_path": "Textualize/rich/rich/errors.py",
+        "train_path": "psf/requests/src/requests/exceptions.py",
+        "similarity": 0.2659
+      },
+      {
+        "test_path": "Textualize/rich/rich/progress.py",
+        "train_path": "pallets/click/src/click/_termui_impl.py",
+        "similarity": 0.2641
+      }
+    ]
+  },
+  "Java": {
+    "train_files": 160,
+    "test_files": 80,
+    "pairs_above_0_90": 0,
+    "closest": [
+      {
+        "test_path": "google/gson/gson/src/main/java/com/google/gson/internal/bind/IgnoreAndroidApiLevelRequirement.java",
+        "train_path": "apache/commons-lang/src/main/java/org/apache/commons/lang3/builder/EqualsExclude.java",
+        "similarity": 0.6131
+      },
+      {
+        "test_path": "google/gson/gson/src/main/java/com/google/gson/reflect/package-info.java",
+        "train_path": "apache/commons-lang/src/main/java/org/apache/commons/lang3/event/package-info.java",
+        "similarity": 0.4588
+      },
+      {
+        "test_path": "google/gson/gson/src/main/java/com/google/gson/stream/package-info.java",
+        "train_path": "apache/commons-lang/src/main/java/org/apache/commons/lang3/event/package-info.java",
+        "similarity": 0.4564
+      },
+      {
+        "test_path": "google/gson/gson/src/main/java/com/google/gson/internal/ReflectionAccessFilterHelper.java",
+        "train_path": "apache/commons-lang/src/main/java/org/apache/commons/lang3/reflect/AccessibleObjects.java",
+        "similarity": 0.4464
+      },
+      {
+        "test_path": "google/gson/gson/src/main/java/com/google/gson/annotations/Since.java",
+        "train_path": "apache/commons-lang/src/main/java/org/apache/commons/lang3/builder/EqualsExclude.java",
+        "similarity": 0.441
+      }
+    ]
+  }
+}
