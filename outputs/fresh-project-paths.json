@@ -1,0 +1,343 @@
+{
+  "fresh_project": "urllib3/urllib3",
+  "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+  "files": [
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/_base_connection.py",
+      "sha256": "88e5d4b366836ea221995fc82fe7aa83de424bf11d4ac218a310bab39f46a72d"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/response.py",
+      "sha256": "393374bb4b74f9517ad29441f4e03150a7d33ee49f4bbec935ff66db43dcd369"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/emscripten/__init__.py",
+      "sha256": "c325ef7bcae6a97eecd8aa91401c43e56978f23cd63e7e7ed6efd7a100442d57"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/http2/probe.py",
+      "sha256": "6f32123f8100e97322407ad10907f9c48d5492afb25171c1212c5e68fa6d2cfd"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/filepost.py",
+      "sha256": "53c78d67e9a928a1e1ae56c7104893c7180ad7a21e8e111aeeecf8db2a80fdd2"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/__init__.py",
+      "sha256": "faa792d1071e8af6b3bc110a0cd142008fba00271d0ce1384ccbe8ed22cd9404"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/timeout.py",
+      "sha256": "e1e4f5155799654ee1ee6603d49ab639735ee1fc5e91d36f868594919bac4690"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/request.py",
+      "sha256": "d9af3b7ae5309e3ca50777f27994b3fd5b3aeb32c6aaa44a252ddba5366c89b0"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/response.py",
+      "sha256": "bd013adfdba81218f5be98c4771bb994d22124249466477ba6a965508d0164e0"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/connection.py",
+      "sha256": "2633bbdb69731e5ccb5cf4e4afd65605d86c7979cc5633126f50c92d5ad74a74"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/ssl_match_hostname.py",
+      "sha256": "16de38289cd3cc632629f7ff6573fdd658b65785a19af132d7a3ca05cbf8bd99"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/_collections.py",
+      "sha256": "d80f8d6b64840b4bdc228da5f40f2a6b9aa687900fb1a87e42b62b91d23c3f90"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/connectionpool.py",
+      "sha256": "97d97d6fa6e7cecc6472ce002215c141d7686c49205dd822dc595e7afadab889"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/emscripten/fetch.py",
+      "sha256": "e7171dfbebe217165dda7072d1a2bbdddb49f53b21d7261953f4945f09f089b9"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/poolmanager.py",
+      "sha256": "497b078d8cb76b44ea85c6b7d930bfb3add5910ee63dfc92eed2108b4ecf5d19"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/http2/connection.py",
+      "sha256": "9e3960af8c0b862009bed52ac44127e12f79be27db95346b9ab6911e809cbfad"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/fields.py",
+      "sha256": "6862c5015669554f856c996596f7b8021834fa91fd659050d88cfb95fa648e43"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/_request_methods.py",
+      "sha256": "802785f3948efd45385a83f0607228cffb70f9e33f1153a42c5a7c385b02ec30"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/socks.py",
+      "sha256": "81141f708d6928e021e62238fd30c090a6803f737f1f620de49e660652990691"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/url.py",
+      "sha256": "b2fda11a5cab9671d4ba3f519529073b257d4383ca51f7b91b946f138ea495b4"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/retry.py",
+      "sha256": "527b808174371a69bb97c31b2f33ee30d4c0e53dd629697942f574af9bc9fc75"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/connection.py",
+      "sha256": "47bd3cccc35de8dbce202ecdc1a56ca12cdd5436b2a04bbfd551dc176d39e8ae"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/emscripten/request.py",
+      "sha256": "98bdbcb33cb52af137349856a2be633666aba7c830a650d4fbb8301996398344"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/pyopenssl.py",
+      "sha256": "5acf2f0ae6527e023a4031da552246600f6e753581f4a2f4c19ff4d7c88a8230"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/emscripten/connection.py",
+      "sha256": "65f562277f6b9eac6fc1d4b53a78c7df7740992ffa57fb3f8948ccf4d5a13297"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/__init__.py",
+      "sha256": "24ca35b60d67215d40789daf10d0bf4f17e5d1ee61e86ce5f43195935ad645ba"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/http2/__init__.py",
+      "sha256": "c73ac0487ed1e4035190f24ea2de651a70133aadca2aec97cc8e36adc9f09aab"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/util.py",
+      "sha256": "8f795b64ad633f28b00f7e13f08809cdd5846554fee04fb4bd82098bd52378d0"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/contrib/emscripten/response.py",
+      "sha256": "083a58d0616896e47723110290cda01f9b837d80ccd042f5156afb07beb0b603"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/proxy.py",
+      "sha256": "b1e3fcf90e41e9b07474cb703e3f98719650df4bc7b8ba91bbeb48d096767f3b"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/exceptions.py",
+      "sha256": "8503c7a2aa38cb0e3a7ac3525647225505d5520031580825b21e8c6f242d6be4"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/ssl_.py",
+      "sha256": "72c779c13f6e2afa22149d75f98a5fab0cdc886193515d9dae62e12354fd61c4"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/wait.py",
+      "sha256": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662"
+    },
+    {
+      "project": "urllib3/urllib3",
+      "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "license": "MIT",
+      "path": "src/urllib3/util/ssltransport.py",
+      "sha256": "4ecccd28732c870744f66112a07ef809cc9d0c2c10cf4874214879bd74645982"
+    }
+  ],
+  "functions": {
+    "train": 47,
+    "test": 37
+  },
+  "pretrain_examples": 5560,
+  "max_cross_split_similarity": 0.5079961636401087,
+  "scope": "Restricted Python static normal-flow CFG, AST-supplied statement boundaries and supervised probe targets; native traces untested.",
+  "results": {
+    "structural_7": {
+      "correct_edges": 358,
+      "edges": 379,
+      "nonnext_correct": 91,
+      "nonnext_edges": 112,
+      "false_arm_correct": 60,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "random_7": {
+      "correct_edges": 353,
+      "edges": 379,
+      "nonnext_correct": 86,
+      "nonnext_edges": 112,
+      "false_arm_correct": 54,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "pretrained_7": {
+      "correct_edges": 353,
+      "edges": 379,
+      "nonnext_correct": 86,
+      "nonnext_edges": 112,
+      "false_arm_correct": 55,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    },
+    "structural_19": {
+      "correct_edges": 358,
+      "edges": 379,
+      "nonnext_correct": 91,
+      "nonnext_edges": 112,
+      "false_arm_correct": 60,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "random_19": {
+      "correct_edges": 354,
+      "edges": 379,
+      "nonnext_correct": 87,
+      "nonnext_edges": 112,
+      "false_arm_correct": 56,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    },
+    "pretrained_19": {
+      "correct_edges": 352,
+      "edges": 379,
+      "nonnext_correct": 85,
+      "nonnext_edges": 112,
+      "false_arm_correct": 54,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    },
+    "structural_31": {
+      "correct_edges": 358,
+      "edges": 379,
+      "nonnext_correct": 91,
+      "nonnext_edges": 112,
+      "false_arm_correct": 60,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "random_31": {
+      "correct_edges": 354,
+      "edges": 379,
+      "nonnext_correct": 87,
+      "nonnext_edges": 112,
+      "false_arm_correct": 56,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    },
+    "pretrained_31": {
+      "correct_edges": 354,
+      "edges": 379,
+      "nonnext_correct": 88,
+      "nonnext_edges": 112,
+      "false_arm_correct": 57,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    }
+  }
+}
