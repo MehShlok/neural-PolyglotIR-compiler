@@ -1,0 +1,175 @@
+{
+  "files": [
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/constants.py",
+      "license": "BSD-3-Clause",
+      "sha256": "18ca05c9d045fe476969128fa0ce5c97932f8aab9544b57266d7e9e7ed7a8e0d"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/async_utils.py",
+      "license": "BSD-3-Clause",
+      "sha256": "81f2ed3a42b7203512b0e9f61c661d0911838a9f785a14abeda1d5d650327a7a"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/loaders.py",
+      "license": "BSD-3-Clause",
+      "sha256": "805fd7669666d5e301a955d0502e58d6bba51bb1bf77b3f049117b8d07dfb96d"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/nativetypes.py",
+      "license": "BSD-3-Clause",
+      "sha256": "2345deb54f9c7ee40a098d129bf3f33264b9ad28740a943141129366f33c5203"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/idtracking.py",
+      "license": "BSD-3-Clause",
+      "sha256": "67cf1d827792f489021b4f8aa8d46d5f57a4f385bc5165fc0d4dec299b65bcef"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/nodes.py",
+      "license": "BSD-3-Clause",
+      "sha256": "8decfec152c75d6a90b052edfe434c0049256efaf79ba1d0d786adc3dc74bf0e"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/parser.py",
+      "license": "BSD-3-Clause",
+      "sha256": "b3f22fe9071e83d6dadb401e747b6777399db83768d4e161c04a3ec404e25cf6"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/bccache.py",
+      "license": "BSD-3-Clause",
+      "sha256": "d72be2f2e31a734ca2f099e08e6e4f1152939d97ccde72e418f5fbfba1d41ee7"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/sandbox.py",
+      "license": "BSD-3-Clause",
+      "sha256": "d62b0cf53172ba01780d839a9e186c227e42d1928c230564fcfa44a48066c03c"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/environment.py",
+      "license": "BSD-3-Clause",
+      "sha256": "31b30f0d9bf368eff55fe1a908f57d1a52f27ddf94ac9d37ade0351abc2f2b53"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/ext.py",
+      "license": "BSD-3-Clause",
+      "sha256": "623aff178464ee9cfba4db495224f9948e1ec85996908abffa32352382a4b859"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/meta.py",
+      "license": "BSD-3-Clause",
+      "sha256": "079500766434d1a218be9e93146512e2f8e11cd27e1c1dfd81f5a6e9bee96252"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/exceptions.py",
+      "license": "BSD-3-Clause",
+      "sha256": "1efacd49bb89144b578bf05076e81f1d01f513db8139a4070dc2591285de28f4"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/utils.py",
+      "license": "BSD-3-Clause",
+      "sha256": "a87ae5bb3365aa9009cf3f55252a7721e7ed90c350d8ad58ebd9ee03340bbd3e"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/lexer.py",
+      "license": "BSD-3-Clause",
+      "sha256": "36cedcead16de1c53cd16c1b65aba2861599318fb36d9b99df791c98bb186017"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/optimizer.py",
+      "license": "BSD-3-Clause",
+      "sha256": "fb18c24656c9f3230248ba7132d6f017b407c01557aed562c2b831fe8737aef8"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/runtime.py",
+      "license": "BSD-3-Clause",
+      "sha256": "e245ee3a0248a9ce883e89e04d079a7de232918bf8bfd50965212a4002301341"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/compiler.py",
+      "license": "BSD-3-Clause",
+      "sha256": "cc09c15d1d9b981b226a1074c5b4ff49afb79ae459614178efcfb899adb1c8aa"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/tests.py",
+      "license": "BSD-3-Clause",
+      "sha256": "54bb018551675a0f8fc52073d4c8519cd5a03f5a2f5e4de778ed452d031e0bd4"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/filters.py",
+      "license": "BSD-3-Clause",
+      "sha256": "4710ac67c53b98a3a98182852379cd9b2a00a6e9cc957a6ac598e3767f45836f"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/__init__.py",
+      "license": "BSD-3-Clause",
+      "sha256": "447fd98f9910c42ccd8d058b80c74ac852e1476d6f61ab8fd9d697aa69acf98b"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/debug.py",
+      "license": "BSD-3-Clause",
+      "sha256": "7de6a5653e450fcb474dd37b8a20f0cf7ef057139e5656418f0c478b1a2639d5"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/defaults.py",
+      "license": "BSD-3-Clause",
+      "sha256": "7ae8b5b32bd66fc36a0d7e32f415a91bb3a64e7a7307f3b03876bda9d9d0880d"
+    },
+    {
+      "project": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "path": "src/jinja2/visitor.py",
+      "license": "BSD-3-Clause",
+      "sha256": "a58a0fc9c3ed46072e28ad55677273ebf5c8c82ee46d9a81e19b64df6e2ac3d9"
+    }
+  ],
+  "max_cross_split_similarity": 0.3735825697106148,
+  "exact_overlap": 0,
+  "token_normalized_overlap": 0
+}

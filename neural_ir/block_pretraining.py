@@ -1,5 +1,6 @@
 """Causal line-continuation pretraining with a matched block-structure ablation."""
 import copy
+import argparse
 import hashlib
 import json
 
@@ -21,9 +22,14 @@ def causal_context(ts, index):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--manifest", default="outputs/fresh-project-paths.json")
+    parser.add_argument("--output", default="outputs/block-pretraining.json")
+    parser.add_argument("--no-demo", action="store_true")
+    args = parser.parse_args()
     torch.set_num_threads(4)
     records = json.loads((ROOT / "outputs/source-corpus-manifest.json").read_text())["records"]
-    fresh = json.loads((ROOT / "outputs/fresh-project-paths.json").read_text())
+    fresh = json.loads((ROOT / args.manifest).read_text())
     train_records = [r for r in records if r["split"] == "train" and r["language"] == "Python"]
     graphs = {"train": [], "test": []}
     demo = []
@@ -56,13 +62,14 @@ def main():
                                            for (src, arm), dst in graph.items()], "predictions": {}})
     x, labels, indents = torch.tensor(x), torch.tensor(labels), torch.tensor(indents)
     report = {"training_lines": len(x), "functions": {k: len(v) for k, v in graphs.items()},
+              "evaluation_manifest": args.manifest,
               "objective": "Predict next lexical line leading keyword and optionally indentation-change sign from previous/current-line tokens only. No CFG pretraining labels.",
-              "evaluation": "Reused urllib3 static CFG test. AST boundaries and supervised probe labels supplied. Native execution untested.",
+              "evaluation": "Pinned project static CFG test. AST boundaries and supervised probe labels supplied. Native execution untested.",
               "results": {}, "losses": {}}
     for seed in (7, 19, 31):
         torch.manual_seed(seed)
         initial = MaskedModel()
-        for name in ("random", "next_keyword", "joint_block", "shuffled_indent"):
+        for name in ("structural", "random", "next_keyword", "joint_block", "shuffled_indent"):
             encoder = copy.deepcopy(initial)
             torch.manual_seed(seed + 100)
             keyword = torch.nn.Linear(64, len(LABELS)+1)
@@ -71,7 +78,7 @@ def main():
             order = torch.randperm(len(indents))
             target_indent = indents[order] if name == "shuffled_indent" else indents
             losses = []
-            if name != "random":
+            if name not in ("structural", "random"):
                 for epoch in range(8):
                     total = 0.0
                     for batch in torch.randperm(len(labels)).split(128):
@@ -84,8 +91,8 @@ def main():
                         optimizer.step()
                         total += float(loss.detach()) * len(batch)
                     losses.append(total / len(labels))
-            train = features(graphs["train"], encoder)
-            test = features(graphs["test"], encoder)
+            train = features(graphs["train"], encoder, structural_only=name == "structural")
+            test = features(graphs["test"], encoder, structural_only=name == "structural")
             probe = HistGradientBoostingClassifier(max_iter=100, max_leaf_nodes=7, l2_regularization=1, random_state=7)
             probe.fit(train[0], train[1])
             scores = probe.predict_proba(test[0])[:, 1]
@@ -98,8 +105,9 @@ def main():
             report["results"][f"{name}_{seed}"] = result
             report["losses"][f"{name}_{seed}"] = losses
             print(seed, name, result, flush=True)
-    (ROOT / "outputs/block-pretraining.json").write_text(json.dumps(report, indent=2) + "\n")
-    (ROOT / "docs/path-data.js").write_text("window.pathData = " + json.dumps(demo) + ";\n", encoding="utf-8")
+    (ROOT / args.output).write_text(json.dumps(report, indent=2) + "\n")
+    if not args.no_demo:
+        (ROOT / "docs/path-data.js").write_text("window.pathData = " + json.dumps(demo) + ";\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
