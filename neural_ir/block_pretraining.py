@@ -26,6 +26,7 @@ def main():
     fresh = json.loads((ROOT / "outputs/fresh-project-paths.json").read_text())
     train_records = [r for r in records if r["split"] == "train" and r["language"] == "Python"]
     graphs = {"train": [], "test": []}
+    demo = []
     x, labels, indents = [], [], []
     for split, selected in (("train", train_records), ("test", fresh["files"])):
         for record in selected:
@@ -46,6 +47,13 @@ def main():
                 contexts = [causal_context(ts, next(i for i, (_, line) in enumerate(ts) if line == n.lineno)) for n in nodes]
                 contexts.append(encoded[-1])
                 graphs[split].append((contexts, graph, nodes, lines))
+                if split == "test":
+                    demo.append({"path": record["path"], "commit": record["commit"],
+                                 "line": nodes[0].lineno,
+                                 "statements": [{"line": n.lineno, "text": lines[n.lineno-1].strip()}
+                                                for n in nodes] + [{"line": None, "text": "Exit"}],
+                                 "edges": [{"source": src, "arm": arm, "reference": dst}
+                                           for (src, arm), dst in graph.items()], "predictions": {}})
     x, labels, indents = torch.tensor(x), torch.tensor(labels), torch.tensor(indents)
     report = {"training_lines": len(x), "functions": {k: len(v) for k, v in graphs.items()},
               "objective": "Predict next lexical line leading keyword and optionally indentation-change sign from previous/current-line tokens only. No CFG pretraining labels.",
@@ -80,11 +88,18 @@ def main():
             test = features(graphs["test"], encoder)
             probe = HistGradientBoostingClassifier(max_iter=100, max_leaf_nodes=7, l2_regularization=1, random_state=7)
             probe.fit(train[0], train[1])
-            result = evaluate(probe.predict_proba(test[0])[:, 1], test)
+            scores = probe.predict_proba(test[0])[:, 1]
+            result = evaluate(scores, test)
+            start = 0
+            for item, end in zip(demo, test[3]):
+                item["predictions"][f"{name}_{seed}"] = [int(scores[a:b].argmax())
+                                                        for a, b, _, _, _ in test[2][start:end]]
+                start = end
             report["results"][f"{name}_{seed}"] = result
             report["losses"][f"{name}_{seed}"] = losses
             print(seed, name, result, flush=True)
     (ROOT / "outputs/block-pretraining.json").write_text(json.dumps(report, indent=2) + "\n")
+    (ROOT / "docs/path-data.js").write_text("window.pathData = " + json.dumps(demo) + ";\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
