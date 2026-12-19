@@ -1,0 +1,45 @@
+{
+  "pretrain_examples": 5560,
+  "functions": {
+    "train": 47,
+    "test": 28
+  },
+  "scope": "Static Python normal-flow edges only; AST supplies scoring/training labels and candidate statements. No native execution scoring.",
+  "results": {
+    "next_statement": {
+      "correct_edges": 246,
+      "edges": 331,
+      "accuracy": 0.7432
+    },
+    "random_7": {
+      "correct_edges": 56,
+      "edges": 331,
+      "accuracy": 0.1692
+    },
+    "pretrained_7": {
+      "correct_edges": 53,
+      "edges": 331,
+      "accuracy": 0.1601
+    },
+    "random_19": {
+      "correct_edges": 47,
+      "edges": 331,
+      "accuracy": 0.142
+    },
+    "pretrained_19": {
+      "correct_edges": 62,
+      "edges": 331,
+      "accuracy": 0.1873
+    },
+    "random_31": {
+      "correct_edges": 48,
+      "edges": 331,
+      "accuracy": 0.145
+    },
+    "pretrained_31": {
+      "correct_edges": 49,
+      "edges": 331,
+      "accuracy": 0.148
+    }
+  }
+}
