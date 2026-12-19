@@ -1,0 +1,999 @@
+{
+  "training_examples": 10570,
+  "test_examples": 6777,
+  "labels": [
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "break",
+    "continue",
+    "throw",
+    "raise",
+    "try",
+    "catch",
+    "except",
+    "finally"
+  ],
+  "epochs": 8,
+  "window_each_side": 12,
+  "train_loss": {
+    "7": [
+      1.1795,
+      0.6095,
+      0.4094,
+      0.287,
+      0.1965,
+      0.1291,
+      0.0819,
+      0.0499
+    ],
+    "19": [
+      1.1156,
+      0.5914,
+      0.4052,
+      0.2824,
+      0.1886,
+      0.1248,
+      0.0769,
+      0.0465
+    ],
+    "31": [
+      1.1831,
+      0.5969,
+      0.4052,
+      0.2818,
+      0.1927,
+      0.1276,
+      0.0809,
+      0.0504
+    ]
+  },
+  "results": {
+    "majority": {
+      "Python": {
+        "accuracy": 0.2037,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 0
+          },
+          "else": {
+            "count": 396,
+            "correct": 0
+          },
+          "for": {
+            "count": 523,
+            "correct": 0
+          },
+          "while": {
+            "count": 44,
+            "correct": 0
+          },
+          "return": {
+            "count": 611,
+            "correct": 611
+          },
+          "break": {
+            "count": 26,
+            "correct": 0
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 0
+          },
+          "try": {
+            "count": 65,
+            "correct": 0
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 0
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.2957,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 0
+          },
+          "else": {
+            "count": 205,
+            "correct": 0
+          },
+          "for": {
+            "count": 615,
+            "correct": 0
+          },
+          "while": {
+            "count": 51,
+            "correct": 0
+          },
+          "return": {
+            "count": 1117,
+            "correct": 1117
+          },
+          "break": {
+            "count": 95,
+            "correct": 0
+          },
+          "continue": {
+            "count": 17,
+            "correct": 0
+          },
+          "throw": {
+            "count": 269,
+            "correct": 0
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 0
+          },
+          "catch": {
+            "count": 83,
+            "correct": 0
+          },
+          "except": {
+            "count": 80,
+            "correct": 0
+          },
+          "finally": {
+            "count": 11,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "neighbor_logistic": {
+      "Python": {
+        "accuracy": 0.524,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 781
+          },
+          "else": {
+            "count": 396,
+            "correct": 176
+          },
+          "for": {
+            "count": 523,
+            "correct": 258
+          },
+          "while": {
+            "count": 44,
+            "correct": 0
+          },
+          "return": {
+            "count": 611,
+            "correct": 265
+          },
+          "break": {
+            "count": 26,
+            "correct": 0
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 19
+          },
+          "try": {
+            "count": 65,
+            "correct": 28
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 45
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.7906,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 1033
+          },
+          "else": {
+            "count": 205,
+            "correct": 203
+          },
+          "for": {
+            "count": 615,
+            "correct": 431
+          },
+          "while": {
+            "count": 51,
+            "correct": 0
+          },
+          "return": {
+            "count": 1117,
+            "correct": 904
+          },
+          "break": {
+            "count": 95,
+            "correct": 92
+          },
+          "continue": {
+            "count": 17,
+            "correct": 0
+          },
+          "throw": {
+            "count": 269,
+            "correct": 183
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 61
+          },
+          "catch": {
+            "count": 83,
+            "correct": 0
+          },
+          "except": {
+            "count": 80,
+            "correct": 79
+          },
+          "finally": {
+            "count": 11,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "neural_7": {
+      "Python": {
+        "accuracy": 0.5713,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 818
+          },
+          "else": {
+            "count": 396,
+            "correct": 149
+          },
+          "for": {
+            "count": 523,
+            "correct": 225
+          },
+          "while": {
+            "count": 44,
+            "correct": 0
+          },
+          "return": {
+            "count": 611,
+            "correct": 426
+          },
+          "break": {
+            "count": 26,
+            "correct": 0
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 25
+          },
+          "try": {
+            "count": 65,
+            "correct": 35
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 36
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.7649,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 979
+          },
+          "else": {
+            "count": 205,
+            "correct": 162
+          },
+          "for": {
+            "count": 615,
+            "correct": 388
+          },
+          "while": {
+            "count": 51,
+            "correct": 6
+          },
+          "return": {
+            "count": 1117,
+            "correct": 975
+          },
+          "break": {
+            "count": 95,
+            "correct": 49
+          },
+          "continue": {
+            "count": 17,
+            "correct": 3
+          },
+          "throw": {
+            "count": 269,
+            "correct": 170
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 59
+          },
+          "catch": {
+            "count": 83,
+            "correct": 19
+          },
+          "except": {
+            "count": 80,
+            "correct": 78
+          },
+          "finally": {
+            "count": 11,
+            "correct": 1
+          }
+        }
+      }
+    },
+    "shuffled_context_7": {
+      "Python": {
+        "accuracy": 0.2617,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 457
+          },
+          "else": {
+            "count": 396,
+            "correct": 15
+          },
+          "for": {
+            "count": 523,
+            "correct": 119
+          },
+          "while": {
+            "count": 44,
+            "correct": 1
+          },
+          "return": {
+            "count": 611,
+            "correct": 191
+          },
+          "break": {
+            "count": 26,
+            "correct": 0
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 0
+          },
+          "try": {
+            "count": 65,
+            "correct": 0
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 2
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.2912,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 502
+          },
+          "else": {
+            "count": 205,
+            "correct": 8
+          },
+          "for": {
+            "count": 615,
+            "correct": 209
+          },
+          "while": {
+            "count": 51,
+            "correct": 2
+          },
+          "return": {
+            "count": 1117,
+            "correct": 371
+          },
+          "break": {
+            "count": 95,
+            "correct": 2
+          },
+          "continue": {
+            "count": 17,
+            "correct": 0
+          },
+          "throw": {
+            "count": 269,
+            "correct": 5
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 0
+          },
+          "catch": {
+            "count": 83,
+            "correct": 1
+          },
+          "except": {
+            "count": 80,
+            "correct": 0
+          },
+          "finally": {
+            "count": 11,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "neural_19": {
+      "Python": {
+        "accuracy": 0.5887,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 857
+          },
+          "else": {
+            "count": 396,
+            "correct": 162
+          },
+          "for": {
+            "count": 523,
+            "correct": 262
+          },
+          "while": {
+            "count": 44,
+            "correct": 0
+          },
+          "return": {
+            "count": 611,
+            "correct": 380
+          },
+          "break": {
+            "count": 26,
+            "correct": 3
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 33
+          },
+          "try": {
+            "count": 65,
+            "correct": 37
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 32
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.7437,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 1010
+          },
+          "else": {
+            "count": 205,
+            "correct": 143
+          },
+          "for": {
+            "count": 615,
+            "correct": 401
+          },
+          "while": {
+            "count": 51,
+            "correct": 6
+          },
+          "return": {
+            "count": 1117,
+            "correct": 955
+          },
+          "break": {
+            "count": 95,
+            "correct": 60
+          },
+          "continue": {
+            "count": 17,
+            "correct": 3
+          },
+          "throw": {
+            "count": 269,
+            "correct": 163
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 50
+          },
+          "catch": {
+            "count": 83,
+            "correct": 15
+          },
+          "except": {
+            "count": 80,
+            "correct": 0
+          },
+          "finally": {
+            "count": 11,
+            "correct": 3
+          }
+        }
+      }
+    },
+    "shuffled_context_19": {
+      "Python": {
+        "accuracy": 0.252,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 546
+          },
+          "else": {
+            "count": 396,
+            "correct": 19
+          },
+          "for": {
+            "count": 523,
+            "correct": 96
+          },
+          "while": {
+            "count": 44,
+            "correct": 0
+          },
+          "return": {
+            "count": 611,
+            "correct": 94
+          },
+          "break": {
+            "count": 26,
+            "correct": 0
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 0
+          },
+          "try": {
+            "count": 65,
+            "correct": 0
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 1
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.2748,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 416
+          },
+          "else": {
+            "count": 205,
+            "correct": 1
+          },
+          "for": {
+            "count": 615,
+            "correct": 300
+          },
+          "while": {
+            "count": 51,
+            "correct": 1
+          },
+          "return": {
+            "count": 1117,
+            "correct": 315
+          },
+          "break": {
+            "count": 95,
+            "correct": 1
+          },
+          "continue": {
+            "count": 17,
+            "correct": 1
+          },
+          "throw": {
+            "count": 269,
+            "correct": 1
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 2
+          },
+          "catch": {
+            "count": 83,
+            "correct": 0
+          },
+          "except": {
+            "count": 80,
+            "correct": 0
+          },
+          "finally": {
+            "count": 11,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "neural_31": {
+      "Python": {
+        "accuracy": 0.6003,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 779
+          },
+          "else": {
+            "count": 396,
+            "correct": 159
+          },
+          "for": {
+            "count": 523,
+            "correct": 321
+          },
+          "while": {
+            "count": 44,
+            "correct": 2
+          },
+          "return": {
+            "count": 611,
+            "correct": 422
+          },
+          "break": {
+            "count": 26,
+            "correct": 2
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 29
+          },
+          "try": {
+            "count": 65,
+            "correct": 42
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 45
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.7636,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 995
+          },
+          "else": {
+            "count": 205,
+            "correct": 139
+          },
+          "for": {
+            "count": 615,
+            "correct": 393
+          },
+          "while": {
+            "count": 51,
+            "correct": 6
+          },
+          "return": {
+            "count": 1117,
+            "correct": 957
+          },
+          "break": {
+            "count": 95,
+            "correct": 62
+          },
+          "continue": {
+            "count": 17,
+            "correct": 2
+          },
+          "throw": {
+            "count": 269,
+            "correct": 171
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 61
+          },
+          "catch": {
+            "count": 83,
+            "correct": 19
+          },
+          "except": {
+            "count": 80,
+            "correct": 78
+          },
+          "finally": {
+            "count": 11,
+            "correct": 1
+          }
+        }
+      }
+    },
+    "shuffled_context_31": {
+      "Python": {
+        "accuracy": 0.243,
+        "examples": 3000,
+        "per_keyword": {
+          "if": {
+            "count": 1190,
+            "correct": 368
+          },
+          "else": {
+            "count": 396,
+            "correct": 42
+          },
+          "for": {
+            "count": 523,
+            "correct": 131
+          },
+          "while": {
+            "count": 44,
+            "correct": 2
+          },
+          "return": {
+            "count": 611,
+            "correct": 172
+          },
+          "break": {
+            "count": 26,
+            "correct": 0
+          },
+          "continue": {
+            "count": 26,
+            "correct": 0
+          },
+          "throw": {
+            "count": 0,
+            "correct": 0
+          },
+          "raise": {
+            "count": 52,
+            "correct": 0
+          },
+          "try": {
+            "count": 65,
+            "correct": 2
+          },
+          "catch": {
+            "count": 1,
+            "correct": 0
+          },
+          "except": {
+            "count": 65,
+            "correct": 12
+          },
+          "finally": {
+            "count": 1,
+            "correct": 0
+          }
+        }
+      },
+      "Java": {
+        "accuracy": 0.2791,
+        "examples": 3777,
+        "per_keyword": {
+          "if": {
+            "count": 1144,
+            "correct": 349
+          },
+          "else": {
+            "count": 205,
+            "correct": 7
+          },
+          "for": {
+            "count": 615,
+            "correct": 159
+          },
+          "while": {
+            "count": 51,
+            "correct": 1
+          },
+          "return": {
+            "count": 1117,
+            "correct": 531
+          },
+          "break": {
+            "count": 95,
+            "correct": 4
+          },
+          "continue": {
+            "count": 17,
+            "correct": 0
+          },
+          "throw": {
+            "count": 269,
+            "correct": 3
+          },
+          "raise": {
+            "count": 0,
+            "correct": 0
+          },
+          "try": {
+            "count": 90,
+            "correct": 0
+          },
+          "catch": {
+            "count": 83,
+            "correct": 0
+          },
+          "except": {
+            "count": 80,
+            "correct": 0
+          },
+          "finally": {
+            "count": 11,
+            "correct": 0
+          }
+        }
+      }
+    }
+  }
+}
