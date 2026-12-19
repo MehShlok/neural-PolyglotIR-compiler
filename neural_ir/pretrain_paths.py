@@ -39,12 +39,17 @@ def context(ts, index):
     return result
 
 
-def functions(text, ts, include_nodes=False):
+def functions(text, ts, include_nodes=False, remove_docstrings=False):
     """Static scoring subset: ordinary exits, if/else, while; no exceptions/calls semantics."""
     allowed = (ast.Assign, ast.AnnAssign, ast.AugAssign, ast.Expr, ast.Return, ast.If, ast.While, ast.Pass)
     for fn in ast.walk(ast.parse(text)):
         if not isinstance(fn, ast.FunctionDef):
             continue
+        if (remove_docstrings and fn.body and isinstance(fn.body[0], ast.Expr)
+                and isinstance(fn.body[0].value, ast.Constant)
+                and isinstance(fn.body[0].value.value, str)):
+            fn = copy.copy(fn)
+            fn.body = fn.body[1:]
         statements = [n for n in ast.walk(fn) if isinstance(n, ast.stmt) and n is not fn]
         if not 4 <= len(statements) <= 35 or any(not isinstance(n, allowed) for n in statements):
             continue

@@ -26,6 +26,7 @@ def main():
     parser.add_argument("--manifest", default="outputs/fresh-project-paths.json")
     parser.add_argument("--output", default="outputs/block-pretraining.json")
     parser.add_argument("--no-demo", action="store_true")
+    parser.add_argument("--continuation", action="store_true", help="Predict first subsequent same-or-lower-indent line and its distance bucket")
     args = parser.parse_args()
     torch.set_num_threads(4)
     records = json.loads((ROOT / "outputs/source-corpus-manifest.json").read_text())["records"]
@@ -44,11 +45,21 @@ def main():
             starts = [i for i, (_, line) in enumerate(ts) if i == 0 or line != ts[i-1][1]]
             if split == "train":
                 for i, j in zip(starts, starts[1:]):
+                    distance = 1
+                    if args.continuation:
+                        current_col = len(lines[ts[i][1]-1])-len(lines[ts[i][1]-1].lstrip())
+                        candidates = [k for k in starts if k > i and
+                                      len(lines[ts[k][1]-1])-len(lines[ts[k][1]-1].lstrip()) <= current_col]
+                        if not candidates:
+                            continue
+                        j = candidates[0]
+                        distance = ts[j][1]-ts[i][1]
                     x.append(causal_context(ts, i))
                     word = ts[j][0]
                     labels.append(LABELS.index(word) if word in LABELS else len(LABELS))
                     cols = [len(lines[ts[k][1]-1]) - len(lines[ts[k][1]-1].lstrip()) for k in (i, j)]
-                    indents.append(int(np.sign(cols[1]-cols[0])) + 1)
+                    indents.append((0 if distance == 1 else 1 if distance <= 5 else 2)
+                                   if args.continuation else int(np.sign(cols[1]-cols[0])) + 1)
             for encoded, graph, nodes in functions(text, ts, include_nodes=True):
                 contexts = [causal_context(ts, next(i for i, (_, line) in enumerate(ts) if line == n.lineno)) for n in nodes]
                 contexts.append(encoded[-1])
@@ -63,7 +74,8 @@ def main():
     x, labels, indents = torch.tensor(x), torch.tensor(labels), torch.tensor(indents)
     report = {"training_lines": len(x), "functions": {k: len(v) for k, v in graphs.items()},
               "evaluation_manifest": args.manifest,
-              "objective": "Predict next lexical line leading keyword and optionally indentation-change sign from previous/current-line tokens only. No CFG pretraining labels.",
+              "objective": ("Predict next same-or-lower-indent line keyword and distance bucket from local causal tokens. No CFG pretraining labels."
+                            if args.continuation else "Predict next lexical line leading keyword and optionally indentation-change sign from previous/current-line tokens only. No CFG pretraining labels."),
               "evaluation": "Pinned project static CFG test. AST boundaries and supervised probe labels supplied. Native execution untested.",
               "results": {}, "losses": {}}
     for seed in (7, 19, 31):

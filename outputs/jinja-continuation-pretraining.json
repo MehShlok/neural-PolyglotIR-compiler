@@ -1,0 +1,260 @@
+{
+  "training_lines": 7922,
+  "functions": {
+    "train": 47,
+    "test": 66
+  },
+  "evaluation_manifest": "outputs/jinja-path-manifest.json",
+  "objective": "Predict next same-or-lower-indent line keyword and distance bucket from local causal tokens. No CFG pretraining labels.",
+  "evaluation": "Pinned project static CFG test. AST boundaries and supervised probe labels supplied. Native execution untested.",
+  "results": {
+    "structural_7": {
+      "correct_edges": 635,
+      "edges": 717,
+      "nonnext_correct": 125,
+      "nonnext_edges": 207,
+      "false_arm_correct": 98,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "random_7": {
+      "correct_edges": 631,
+      "edges": 717,
+      "nonnext_correct": 121,
+      "nonnext_edges": 207,
+      "false_arm_correct": 90,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "next_keyword_7": {
+      "correct_edges": 624,
+      "edges": 717,
+      "nonnext_correct": 114,
+      "nonnext_edges": 207,
+      "false_arm_correct": 84,
+      "false_arm_edges": 131,
+      "exact_graphs": 24,
+      "graphs": 66
+    },
+    "joint_block_7": {
+      "correct_edges": 628,
+      "edges": 717,
+      "nonnext_correct": 118,
+      "nonnext_edges": 207,
+      "false_arm_correct": 89,
+      "false_arm_edges": 131,
+      "exact_graphs": 24,
+      "graphs": 66
+    },
+    "shuffled_indent_7": {
+      "correct_edges": 629,
+      "edges": 717,
+      "nonnext_correct": 119,
+      "nonnext_edges": 207,
+      "false_arm_correct": 89,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "structural_19": {
+      "correct_edges": 635,
+      "edges": 717,
+      "nonnext_correct": 125,
+      "nonnext_edges": 207,
+      "false_arm_correct": 98,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "random_19": {
+      "correct_edges": 628,
+      "edges": 717,
+      "nonnext_correct": 118,
+      "nonnext_edges": 207,
+      "false_arm_correct": 90,
+      "false_arm_edges": 131,
+      "exact_graphs": 23,
+      "graphs": 66
+    },
+    "next_keyword_19": {
+      "correct_edges": 626,
+      "edges": 717,
+      "nonnext_correct": 116,
+      "nonnext_edges": 207,
+      "false_arm_correct": 89,
+      "false_arm_edges": 131,
+      "exact_graphs": 23,
+      "graphs": 66
+    },
+    "joint_block_19": {
+      "correct_edges": 629,
+      "edges": 717,
+      "nonnext_correct": 119,
+      "nonnext_edges": 207,
+      "false_arm_correct": 90,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "shuffled_indent_19": {
+      "correct_edges": 629,
+      "edges": 717,
+      "nonnext_correct": 119,
+      "nonnext_edges": 207,
+      "false_arm_correct": 92,
+      "false_arm_edges": 131,
+      "exact_graphs": 23,
+      "graphs": 66
+    },
+    "structural_31": {
+      "correct_edges": 635,
+      "edges": 717,
+      "nonnext_correct": 125,
+      "nonnext_edges": 207,
+      "false_arm_correct": 98,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "random_31": {
+      "correct_edges": 629,
+      "edges": 717,
+      "nonnext_correct": 119,
+      "nonnext_edges": 207,
+      "false_arm_correct": 89,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "next_keyword_31": {
+      "correct_edges": 629,
+      "edges": 717,
+      "nonnext_correct": 120,
+      "nonnext_edges": 207,
+      "false_arm_correct": 91,
+      "false_arm_edges": 131,
+      "exact_graphs": 25,
+      "graphs": 66
+    },
+    "joint_block_31": {
+      "correct_edges": 630,
+      "edges": 717,
+      "nonnext_correct": 120,
+      "nonnext_edges": 207,
+      "false_arm_correct": 92,
+      "false_arm_edges": 131,
+      "exact_graphs": 24,
+      "graphs": 66
+    },
+    "shuffled_indent_31": {
+      "correct_edges": 632,
+      "edges": 717,
+      "nonnext_correct": 123,
+      "nonnext_edges": 207,
+      "false_arm_correct": 92,
+      "false_arm_edges": 131,
+      "exact_graphs": 26,
+      "graphs": 66
+    }
+  },
+  "losses": {
+    "structural_7": [],
+    "random_7": [],
+    "next_keyword_7": [
+      1.1405291005506326,
+      0.8050330195936161,
+      0.7192978675965558,
+      0.6576713417190941,
+      0.5864728856827086,
+      0.5241069582729923,
+      0.4636674736882965,
+      0.4145435749566546
+    ],
+    "joint_block_7": [
+      1.9581722513770432,
+      1.4453403086892225,
+      1.2969642300643092,
+      1.1825099966496537,
+      1.0735794762955926,
+      0.981798991564698,
+      0.8930589855695367,
+      0.8146886206190864
+    ],
+    "shuffled_indent_7": [
+      2.1627097930669845,
+      1.791328742660016,
+      1.6887790267740166,
+      1.6088297106767657,
+      1.5197464825378106,
+      1.4340345334055689,
+      1.3495572029536074,
+      1.2664820984197789
+    ],
+    "structural_19": [],
+    "random_19": [],
+    "next_keyword_19": [
+      1.133823738754834,
+      0.824033084450813,
+      0.7361468510084819,
+      0.6696036247947065,
+      0.6099743268099195,
+      0.5481597240661558,
+      0.4913239381554692,
+      0.440393397743971
+    ],
+    "joint_block_19": [
+      1.9382134705172498,
+      1.4550483742617382,
+      1.3104199267071746,
+      1.1988992008468293,
+      1.1000554383448116,
+      1.0101992518454601,
+      0.91812386664138,
+      0.8393597671613041
+    ],
+    "shuffled_indent_19": [
+      2.1599567093592764,
+      1.8171041638403942,
+      1.708337570133609,
+      1.6246771592138032,
+      1.5350124316816227,
+      1.448293380350875,
+      1.3595336335260921,
+      1.2774017918323575
+    ],
+    "structural_31": [],
+    "random_31": [],
+    "next_keyword_31": [
+      1.1310127509329482,
+      0.8157385897829026,
+      0.7259300434357648,
+      0.6584595892652663,
+      0.592798419972015,
+      0.5272319108300425,
+      0.46119139649536356,
+      0.40681210291924363
+    ],
+    "joint_block_31": [
+      1.9662175806325302,
+      1.4913229107465507,
+      1.3377524956522853,
+      1.2180099985991364,
+      1.1064698646779434,
+      0.9994982864723697,
+      0.9025657530897526,
+      0.8151743906190136
+    ],
+    "shuffled_indent_31": [
+      2.149482683411935,
+      1.8111083351340869,
+      1.7081661246335136,
+      1.6173114744107913,
+      1.5311657345917935,
+      1.4399826910061777,
+      1.3438037861720746,
+      1.2582469719643847
+    ]
+  }
+}
