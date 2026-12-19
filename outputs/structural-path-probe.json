@@ -1,0 +1,32 @@
+{
+  "position": {
+    "correct_edges": 293,
+    "edges": 331,
+    "nonnext_correct": 47,
+    "nonnext_edges": 85,
+    "false_arm_correct": 47,
+    "false_arm_edges": 61,
+    "exact_graphs": 10,
+    "graphs": 28
+  },
+  "keywords": {
+    "correct_edges": 305,
+    "edges": 331,
+    "nonnext_correct": 59,
+    "nonnext_edges": 85,
+    "false_arm_correct": 47,
+    "false_arm_edges": 61,
+    "exact_graphs": 15,
+    "graphs": 28
+  },
+  "keywords_indentation": {
+    "correct_edges": 315,
+    "edges": 331,
+    "nonnext_correct": 69,
+    "nonnext_edges": 85,
+    "false_arm_correct": 53,
+    "false_arm_edges": 61,
+    "exact_graphs": 17,
+    "graphs": 28
+  }
+}

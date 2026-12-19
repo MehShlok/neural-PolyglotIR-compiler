@@ -1,0 +1,159 @@
+{
+  "scope": "Reused restricted Python evaluation set for diagnosis; static AST edge supervision, no native trace scoring.",
+  "functions": {
+    "train": 47,
+    "test": 28
+  },
+  "results": {
+    "random_original_7": {
+      "correct_edges": 56,
+      "edges": 331,
+      "nonnext_correct": 21,
+      "nonnext_edges": 85,
+      "false_arm_correct": 11,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "pretrained_original_7": {
+      "correct_edges": 53,
+      "edges": 331,
+      "nonnext_correct": 17,
+      "nonnext_edges": 85,
+      "false_arm_correct": 6,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "position_only_7": {
+      "correct_edges": 246,
+      "edges": 331,
+      "nonnext_correct": 0,
+      "nonnext_edges": 85,
+      "false_arm_correct": 0,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "random_position_7": {
+      "correct_edges": 240,
+      "edges": 331,
+      "nonnext_correct": 3,
+      "nonnext_edges": 85,
+      "false_arm_correct": 2,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "pretrained_position_7": {
+      "correct_edges": 236,
+      "edges": 331,
+      "nonnext_correct": 5,
+      "nonnext_edges": 85,
+      "false_arm_correct": 2,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "random_original_19": {
+      "correct_edges": 47,
+      "edges": 331,
+      "nonnext_correct": 14,
+      "nonnext_edges": 85,
+      "false_arm_correct": 5,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "pretrained_original_19": {
+      "correct_edges": 62,
+      "edges": 331,
+      "nonnext_correct": 21,
+      "nonnext_edges": 85,
+      "false_arm_correct": 10,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "position_only_19": {
+      "correct_edges": 246,
+      "edges": 331,
+      "nonnext_correct": 0,
+      "nonnext_edges": 85,
+      "false_arm_correct": 0,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "random_position_19": {
+      "correct_edges": 238,
+      "edges": 331,
+      "nonnext_correct": 0,
+      "nonnext_edges": 85,
+      "false_arm_correct": 0,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "pretrained_position_19": {
+      "correct_edges": 243,
+      "edges": 331,
+      "nonnext_correct": 4,
+      "nonnext_edges": 85,
+      "false_arm_correct": 1,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "random_original_31": {
+      "correct_edges": 48,
+      "edges": 331,
+      "nonnext_correct": 13,
+      "nonnext_edges": 85,
+      "false_arm_correct": 7,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "pretrained_original_31": {
+      "correct_edges": 49,
+      "edges": 331,
+      "nonnext_correct": 14,
+      "nonnext_edges": 85,
+      "false_arm_correct": 10,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "position_only_31": {
+      "correct_edges": 246,
+      "edges": 331,
+      "nonnext_correct": 0,
+      "nonnext_edges": 85,
+      "false_arm_correct": 0,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "random_position_31": {
+      "correct_edges": 236,
+      "edges": 331,
+      "nonnext_correct": 2,
+      "nonnext_edges": 85,
+      "false_arm_correct": 2,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    },
+    "pretrained_position_31": {
+      "correct_edges": 242,
+      "edges": 331,
+      "nonnext_correct": 5,
+      "nonnext_edges": 85,
+      "false_arm_correct": 4,
+      "false_arm_edges": 61,
+      "exact_graphs": 0,
+      "graphs": 28
+    }
+  }
+}

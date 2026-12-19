@@ -39,7 +39,7 @@ def context(ts, index):
     return result
 
 
-def functions(text, ts):
+def functions(text, ts, include_nodes=False):
     """Static scoring subset: ordinary exits, if/else, while; no exceptions/calls semantics."""
     allowed = (ast.Assign, ast.AnnAssign, ast.AugAssign, ast.Expr, ast.Return, ast.If, ast.While, ast.Pass)
     for fn in ast.walk(ast.parse(text)):
@@ -71,7 +71,7 @@ def functions(text, ts):
         wire(fn.body, len(nodes))
         encoded = [context(ts, next(i for i, (_, line) in enumerate(ts) if line == n.lineno)) for n in nodes]
         encoded.append([1] * (WINDOW * 2))
-        yield encoded, graph
+        yield (encoded, graph, nodes) if include_nodes else (encoded, graph)
 
 
 def main():
