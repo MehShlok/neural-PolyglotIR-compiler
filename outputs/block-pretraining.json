@@ -1,0 +1,226 @@
+{
+  "training_lines": 7967,
+  "functions": {
+    "train": 47,
+    "test": 37
+  },
+  "objective": "Predict next lexical line leading keyword and optionally indentation-change sign from previous/current-line tokens only. No CFG pretraining labels.",
+  "evaluation": "Reused urllib3 static CFG test. AST boundaries and supervised probe labels supplied. Native execution untested.",
+  "results": {
+    "random_7": {
+      "correct_edges": 356,
+      "edges": 379,
+      "nonnext_correct": 89,
+      "nonnext_edges": 112,
+      "false_arm_correct": 57,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "next_keyword_7": {
+      "correct_edges": 353,
+      "edges": 379,
+      "nonnext_correct": 86,
+      "nonnext_edges": 112,
+      "false_arm_correct": 55,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    },
+    "joint_block_7": {
+      "correct_edges": 357,
+      "edges": 379,
+      "nonnext_correct": 90,
+      "nonnext_edges": 112,
+      "false_arm_correct": 56,
+      "false_arm_edges": 72,
+      "exact_graphs": 23,
+      "graphs": 37
+    },
+    "shuffled_indent_7": {
+      "correct_edges": 355,
+      "edges": 379,
+      "nonnext_correct": 88,
+      "nonnext_edges": 112,
+      "false_arm_correct": 57,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "random_19": {
+      "correct_edges": 356,
+      "edges": 379,
+      "nonnext_correct": 89,
+      "nonnext_edges": 112,
+      "false_arm_correct": 58,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "next_keyword_19": {
+      "correct_edges": 353,
+      "edges": 379,
+      "nonnext_correct": 86,
+      "nonnext_edges": 112,
+      "false_arm_correct": 55,
+      "false_arm_edges": 72,
+      "exact_graphs": 19,
+      "graphs": 37
+    },
+    "joint_block_19": {
+      "correct_edges": 357,
+      "edges": 379,
+      "nonnext_correct": 90,
+      "nonnext_edges": 112,
+      "false_arm_correct": 57,
+      "false_arm_edges": 72,
+      "exact_graphs": 22,
+      "graphs": 37
+    },
+    "shuffled_indent_19": {
+      "correct_edges": 354,
+      "edges": 379,
+      "nonnext_correct": 87,
+      "nonnext_edges": 112,
+      "false_arm_correct": 56,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    },
+    "random_31": {
+      "correct_edges": 355,
+      "edges": 379,
+      "nonnext_correct": 88,
+      "nonnext_edges": 112,
+      "false_arm_correct": 57,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "next_keyword_31": {
+      "correct_edges": 356,
+      "edges": 379,
+      "nonnext_correct": 89,
+      "nonnext_edges": 112,
+      "false_arm_correct": 58,
+      "false_arm_edges": 72,
+      "exact_graphs": 21,
+      "graphs": 37
+    },
+    "joint_block_31": {
+      "correct_edges": 356,
+      "edges": 379,
+      "nonnext_correct": 89,
+      "nonnext_edges": 112,
+      "false_arm_correct": 57,
+      "false_arm_edges": 72,
+      "exact_graphs": 22,
+      "graphs": 37
+    },
+    "shuffled_indent_31": {
+      "correct_edges": 353,
+      "edges": 379,
+      "nonnext_correct": 86,
+      "nonnext_edges": 112,
+      "false_arm_correct": 55,
+      "false_arm_edges": 72,
+      "exact_graphs": 20,
+      "graphs": 37
+    }
+  },
+  "losses": {
+    "random_7": [],
+    "next_keyword_7": [
+      1.1296329486021452,
+      0.8225548163222836,
+      0.7369401601262534,
+      0.6682638534192415,
+      0.6035739723062282,
+      0.5354434229041696,
+      0.47618990081667645,
+      0.4192213268565521
+    ],
+    "joint_block_7": [
+      1.8873984676929434,
+      1.3342034904873326,
+      1.179116715402724,
+      1.0614281836516049,
+      0.9551515835388191,
+      0.8587539154492404,
+      0.7751038468840192,
+      0.6985237833710526
+    ],
+    "shuffled_indent_7": [
+      2.238283587980408,
+      1.9083793736976498,
+      1.8053589789499613,
+      1.7185557951842794,
+      1.6328209996058858,
+      1.5460807685796987,
+      1.457504420069779,
+      1.376338161338269
+    ],
+    "random_19": [],
+    "next_keyword_19": [
+      1.1200231836807837,
+      0.8384873322460782,
+      0.7607621925006147,
+      0.6920373803312063,
+      0.6289568396872703,
+      0.5634694031719224,
+      0.5052994782194165,
+      0.45126548658219906
+    ],
+    "joint_block_19": [
+      1.897169970098457,
+      1.34596606244762,
+      1.1812376127318456,
+      1.067655625959195,
+      0.9683128557047193,
+      0.870739363189083,
+      0.7856629665394387,
+      0.7150680748075976
+    ],
+    "shuffled_indent_19": [
+      2.232015654749563,
+      1.9324024207202677,
+      1.8301704180379785,
+      1.7406207500384505,
+      1.6571579494215365,
+      1.5629337182140146,
+      1.478479110926775,
+      1.3971198660315571
+    ],
+    "random_31": [],
+    "next_keyword_31": [
+      1.126555896215342,
+      0.8390517682042822,
+      0.7493515624086665,
+      0.67889934573222,
+      0.6074380666462678,
+      0.54256381152998,
+      0.47537267750503875,
+      0.4182884558255361
+    ],
+    "joint_block_31": [
+      1.8973507463101598,
+      1.3666993164426637,
+      1.2072871324033558,
+      1.069830082913362,
+      0.9532088654035604,
+      0.856458713811719,
+      0.7563557833998,
+      0.6731894781318082
+    ],
+    "shuffled_indent_31": [
+      2.238517030383407,
+      1.9273177565932198,
+      1.8196964599084597,
+      1.7303281319968835,
+      1.6330609388478325,
+      1.539475966101386,
+      1.4428945467076157,
+      1.3553230115486625
+    ]
+  }
+}
